@@ -1,0 +1,98 @@
+body{
+    margin:0;
+    background:#120018;
+    color:#fff;
+    font-family:Arial, sans-serif;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+#stars{
+    position:fixed;
+    inset:0;
+    background:radial-gradient(#fff 1px, transparent 1px);
+    background-size:30px 30px;
+    opacity:.2;
+}
+
+.card{
+    background:rgba(255,255,255,.08);
+    padding:25px;
+    border-radius:20px;
+    backdrop-filter:blur(6px);
+    text-align:center;
+
+    width:90%;
+    max-width:800px;
+    max-height:90vh;
+    overflow-y:auto;
+}
+
+/* Imagen */
+img{
+    width:240px;
+    height:320px;
+    object-fit:cover;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+
+/* Carta */
+#typed{
+    font-size:16px;          /* Letra más pequeña */
+    line-height:1.8;         /* Espaciado entre líneas */
+    text-align:justify;      /* Texto alineado */
+    white-space:pre-wrap;    /* Respeta los saltos de línea */
+    margin:20px auto;
+    max-width:650px;
+    padding:0 10px;
+}
+
+/* Contador */
+#counter{
+    margin-top:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* Botones */
+button{
+    margin:8px;
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    background:#ff4d88;
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#ff6fa3;
+    transform:scale(1.05);
+}
+
+.hidden{
+    display:none;
+}
+
+.heart{
+    position:fixed;
+    animation:f 5s linear;
+    pointer-events:none;
+}
+
+@keyframes f{
+    from{
+        transform:translateY(-20px);
+        opacity:1;
+    }
+    to{
+        transform:translateY(110vh);
+        opacity:0;
+    }
+}
